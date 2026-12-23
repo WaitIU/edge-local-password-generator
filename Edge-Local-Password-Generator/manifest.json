@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "本地强密码生成器 · Offline Password Generator",
+  "version": "1.2.0",
+  "description": "完全离线生成随机强密码，不保存密码、不请求网络。",
+  "author": "Open Source Contributors",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "本地强密码生成器"
+  },
+  "minimum_chrome_version": "88"
+}
